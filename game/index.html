@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass Descent — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="fit">
+  <div id="stage">
+    <div id="backdrop" aria-hidden="true">
+      <div class="moon"></div>
+      <div class="stars"></div>
+      <svg class="skyline" viewBox="0 0 1280 720" preserveAspectRatio="none">
+        <path d="M0 560 L90 470 L150 530 L230 420 L300 520 L390 450 L470 545 L560 430 L640 530 L730 455 L820 550 L905 435 L985 525 L1070 460 L1150 540 L1280 470 L1280 720 L0 720 Z" fill="#0a2233" opacity="0.85"/>
+        <path d="M0 640 Q160 600 320 638 T640 638 T960 638 T1280 638 L1280 720 L0 720 Z" fill="#06202e"/>
+        <path d="M0 668 Q160 636 320 666 T640 666 T960 666 T1280 666" fill="none" stroke="#2dd4bf" stroke-width="3" opacity="0.35"/>
+        <path d="M0 694 Q160 666 320 692 T640 692 T960 692 T1280 692" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.25"/>
+      </svg>
+      <div class="vignette"></div>
+    </div>
+    <header id="topbar"></header>
+    <main id="screen"></main>
+    <div id="overlay"></div>
+    <div id="floaters"></div>
+    <div id="toast"></div>
+  </div>
+</div>
+<script src="js/cards.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/state.js"></script>
+<script src="js/map.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
